@@ -72,7 +72,7 @@
     {
       "name": "mariadb",
       "title": "MariaDB",
-      "version": 2
+      "version": 3
     },
     {
       "name": "quality",

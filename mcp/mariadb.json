@@ -3,7 +3,7 @@
   "title": "MariaDB",
   "brand": "mariadb",
   "description": "MariaDB 서버에 접속해 SQL 조회·실행",
-  "version": 2,
+  "version": 3,
   "mcp": {
     "repo": "hive-ao/hive-releases",
     "asset": "mariadb-mcp-{os}-{arch}",
@@ -20,5 +20,5 @@
   "configure": {
     "method": "standard"
   },
-  "guide": "접속값(호스트·포트·사용자·비밀번호·데이터베이스)을 설정 폼에 넣으면 MCP 서버 환경 변수로 저장된다. 접속값을 바꾸면 이미 Claude에 등록한 프로필은 등록을 다시 해야 새 값이 쓰인다. 위험한 툴은 ~/.config/hive-cli/allow.yaml(환경 변수 HIVE_CLI_ALLOW_FILE)에 허용 목록을 직접 적어야 열린다."
+  "guide": "접속값(호스트·포트·사용자·비밀번호·데이터베이스)은 하이브가 보관하고 mariadb-cli 설정 파일(~/.mariadb-cli/config.yaml)에 넣는다. 연결은 여러 개(프로필) 둘 수 있고, MCP 호출에서 프로필을 비우면 기본 연결을 쓴다. 위험한 툴은 ~/.config/hive-cli/allow.yaml(환경 변수 HIVE_CLI_ALLOW_FILE)에 허용 목록을 직접 적어야 열린다."
 }
