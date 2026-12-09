@@ -3,17 +3,17 @@
   "title": "SSH Manager",
   "brand": "",
   "description": "SSH 호스트(~/.ssh/config)·터널 조회와 관리",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "sshman-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "sshman-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-sshman",
     "asset": "sshman-{os}-{arch}",
-    "tag_prefix": "sshman/",
+    "tag_prefix": "v",
     "binary": "sshman"
   },
   "cli_bin_env": "SSHMAN_MCP_CLI_BIN",

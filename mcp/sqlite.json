@@ -3,17 +3,17 @@
   "title": "SQLite",
   "brand": "sqlite",
   "description": "로컬 SQLite DB 파일 조회·실행",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "sqlite-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "sqlite-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "sqlite-cli-{os}-{arch}",
-    "tag_prefix": "sqlite-cli/",
+    "tag_prefix": "cli/sqlite/",
     "binary": "sqlite-cli"
   },
   "cli_bin_env": "SQLITE_MCP_CLI_BIN",

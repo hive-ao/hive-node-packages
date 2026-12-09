@@ -3,17 +3,17 @@
   "title": "Terraform",
   "brand": "terraform",
   "description": "Terraform 실행(init·plan·apply 등)",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "terraform-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "terraform-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "terraform-cli-{os}-{arch}",
-    "tag_prefix": "terraform-cli/",
+    "tag_prefix": "cli/terraform/",
     "binary": "terraform-cli"
   },
   "cli_bin_env": "TERRAFORM_MCP_CLI_BIN",

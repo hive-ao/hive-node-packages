@@ -12,102 +12,102 @@
     {
       "name": "aws",
       "title": "AWS",
-      "version": 2
+      "version": 3
     },
     {
       "name": "client",
       "title": "Client",
-      "version": 1
+      "version": 2
     },
     {
       "name": "cloudflare",
       "title": "Cloudflare",
-      "version": 2
+      "version": 3
     },
     {
       "name": "diskman",
       "title": "Disk Manager",
-      "version": 2
+      "version": 3
     },
     {
       "name": "docker",
       "title": "Docker",
-      "version": 1
+      "version": 2
     },
     {
       "name": "dooray",
       "title": "Dooray",
-      "version": 3
+      "version": 4
     },
     {
       "name": "ga4",
       "title": "Google Analytics(GA4)",
-      "version": 2
+      "version": 3
     },
     {
       "name": "git",
       "title": "Git",
-      "version": 1
+      "version": 2
     },
     {
       "name": "github",
       "title": "GitHub",
-      "version": 2
+      "version": 3
     },
     {
       "name": "gitlab",
       "title": "GitLab",
-      "version": 2
+      "version": 3
     },
     {
       "name": "grafana",
       "title": "Grafana",
-      "version": 2
+      "version": 3
     },
     {
       "name": "kafka",
       "title": "Kafka",
-      "version": 2
+      "version": 3
     },
     {
       "name": "mariadb",
       "title": "MariaDB",
-      "version": 3
+      "version": 4
     },
     {
       "name": "quality",
       "title": "Code Quality",
-      "version": 1
+      "version": 2
     },
     {
       "name": "slack",
       "title": "Slack",
-      "version": 2
+      "version": 3
     },
     {
       "name": "sonarqube",
       "title": "SonarQube",
-      "version": 2
+      "version": 3
     },
     {
       "name": "sqlite",
       "title": "SQLite",
-      "version": 1
+      "version": 2
     },
     {
       "name": "sshman",
       "title": "SSH Manager",
-      "version": 2
+      "version": 3
     },
     {
       "name": "terraform",
       "title": "Terraform",
-      "version": 1
+      "version": 2
     },
     {
       "name": "youtube",
       "title": "YouTube",
-      "version": 2
+      "version": 3
     }
   ]
 }

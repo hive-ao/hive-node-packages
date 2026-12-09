@@ -3,17 +3,17 @@
   "title": "SonarQube",
   "brand": "sonarqube",
   "description": "SonarQube 프로젝트·품질 게이트 조회",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "sonarqube-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "sonarqube-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "sonar-cli-{os}-{arch}",
-    "tag_prefix": "sonar-cli/",
+    "tag_prefix": "cli/sonar/",
     "binary": "sonar-cli"
   },
   "cli_bin_env": "SONARQUBE_MCP_CLI_BIN",

@@ -3,17 +3,17 @@
   "title": "Client",
   "brand": "",
   "description": "HTTP·TCP·UDP·TLS·DNS·WebSocket 네트워크 클라이언트(curl 대체)",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "client-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "client-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "client-cli-{os}-{arch}",
-    "tag_prefix": "client-cli/",
+    "tag_prefix": "cli/client/",
     "binary": "client-cli"
   },
   "cli_bin_env": "CLIENT_MCP_CLI_BIN",

@@ -3,17 +3,17 @@
   "title": "Kafka",
   "brand": "apachekafka",
   "description": "Kafka 클러스터·토픽·컨슈머 그룹 조회",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "kafka-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "kafka-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "kafka-cli-{os}-{arch}",
-    "tag_prefix": "kafka-cli/",
+    "tag_prefix": "cli/kafka/",
     "binary": "kafka-cli"
   },
   "cli_bin_env": "KAFKA_MCP_CLI_BIN",

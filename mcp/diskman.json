@@ -3,17 +3,17 @@
   "title": "Disk Manager",
   "brand": "",
   "description": "이 PC의 디스크·메모리 사용량 조회(읽기 전용)와 프로세스 종료",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "diskman-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "diskman-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-diskman",
     "asset": "diskman-{os}-{arch}",
-    "tag_prefix": "diskman/",
+    "tag_prefix": "v",
     "binary": "diskman"
   },
   "cli_bin_env": "DISKMAN_MCP_CLI_BIN",

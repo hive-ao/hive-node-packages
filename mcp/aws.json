@@ -3,17 +3,17 @@
   "title": "AWS",
   "brand": "amazonwebservices",
   "description": "AWS 리소스 읽기 전용 조회",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "aws-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "aws-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "aws-ro-cli-{os}-{arch}",
-    "tag_prefix": "aws-cli/",
+    "tag_prefix": "cli/aws/",
     "binary": "aws-ro-cli"
   },
   "cli_bin_env": "AWS_MCP_CLI_BIN",

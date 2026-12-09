@@ -3,17 +3,17 @@
   "title": "Cloudflare",
   "brand": "cloudflare",
   "description": "Cloudflare 존·DNS·Workers·Pages 조회",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "cloudflare-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "cloudflare-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "cloudflare-cli-{os}-{arch}",
-    "tag_prefix": "cloudflare-cli/",
+    "tag_prefix": "cli/cloudflare/",
     "binary": "cloudflare-cli"
   },
   "cli_bin_env": "CLOUDFLARE_MCP_CLI_BIN",

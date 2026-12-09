@@ -3,17 +3,17 @@
   "title": "Slack",
   "brand": "slack",
   "description": "Slack 채널·메시지 조회와 전송",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "slack-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "slack-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "slack-cli-{os}-{arch}",
-    "tag_prefix": "slack-cli/",
+    "tag_prefix": "cli/slack/",
     "binary": "slack-cli"
   },
   "cli_bin_env": "SLACK_MCP_CLI_BIN",

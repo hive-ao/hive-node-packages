@@ -3,17 +3,17 @@
   "title": "Dooray",
   "brand": "",
   "description": "Dooray 프로젝트·업무·위키·메신저",
-  "version": 3,
+  "version": 4,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "dooray-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "dooray-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "dooray-cli-{os}-{arch}",
-    "tag_prefix": "dooray-cli/",
+    "tag_prefix": "cli/dooray/",
     "binary": "dooray-cli"
   },
   "cli_bin_env": "DOORAY_MCP_CLI_BIN",

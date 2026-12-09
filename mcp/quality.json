@@ -3,17 +3,17 @@
   "title": "Code Quality",
   "brand": "",
   "description": "프로젝트 테스트 커버리지 보고서 조회",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "quality-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "quality-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "quality-cli-{os}-{arch}",
-    "tag_prefix": "quality-cli/",
+    "tag_prefix": "cli/quality/",
     "binary": "quality-cli"
   },
   "cli_bin_env": "QUALITY_MCP_CLI_BIN",

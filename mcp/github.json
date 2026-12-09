@@ -3,17 +3,17 @@
   "title": "GitHub",
   "brand": "github",
   "description": "GitHub 저장소·이슈·PR 조회와 작업",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "github-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "github-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "github-cli-{os}-{arch}",
-    "tag_prefix": "github-cli/",
+    "tag_prefix": "cli/github/",
     "binary": "github-cli"
   },
   "cli_bin_env": "GITHUB_MCP_CLI_BIN",

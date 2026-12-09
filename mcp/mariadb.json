@@ -3,17 +3,17 @@
   "title": "MariaDB",
   "brand": "mariadb",
   "description": "MariaDB 서버에 접속해 SQL 조회·실행",
-  "version": 3,
+  "version": 4,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "mariadb-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "mariadb-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "mariadb-cli-{os}-{arch}",
-    "tag_prefix": "mariadb-cli/",
+    "tag_prefix": "cli/mariadb/",
     "binary": "mariadb-cli"
   },
   "cli_bin_env": "MARIADB_MCP_CLI_BIN",

@@ -3,17 +3,17 @@
   "title": "Grafana",
   "brand": "grafana",
   "description": "Grafana 대시보드·데이터소스·폴더 조회",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "grafana-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "grafana-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "grafana-cli-{os}-{arch}",
-    "tag_prefix": "grafana-cli/",
+    "tag_prefix": "cli/grafana/",
     "binary": "grafana-cli"
   },
   "cli_bin_env": "GRAFANA_MCP_CLI_BIN",

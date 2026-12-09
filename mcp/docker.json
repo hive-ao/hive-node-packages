@@ -3,17 +3,17 @@
   "title": "Docker",
   "brand": "docker",
   "description": "이 PC의 Docker(compose 포함) 조회·작업",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "docker-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "docker-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "docker-cli-{os}-{arch}",
-    "tag_prefix": "docker-cli/",
+    "tag_prefix": "cli/docker/",
     "binary": "docker-cli"
   },
   "cli_bin_env": "DOCKER_MCP_CLI_BIN",

@@ -3,17 +3,17 @@
   "title": "Git",
   "brand": "git",
   "description": "이 PC의 git 저장소 조회·작업",
-  "version": 1,
+  "version": 2,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "git-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "git-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "git-cli-{os}-{arch}",
-    "tag_prefix": "git-cli/",
+    "tag_prefix": "cli/git/",
     "binary": "git-cli"
   },
   "cli_bin_env": "GIT_MCP_CLI_BIN",

@@ -3,17 +3,17 @@
   "title": "YouTube",
   "brand": "youtube",
   "description": "YouTube 채널·영상·분석 조회와 업로드",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "youtube-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "youtube-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "youtube-cli-{os}-{arch}",
-    "tag_prefix": "youtube-cli/",
+    "tag_prefix": "cli/youtube/",
     "binary": "youtube-cli"
   },
   "cli_bin_env": "YOUTUBE_MCP_CLI_BIN",

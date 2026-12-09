@@ -3,17 +3,17 @@
   "title": "GitLab",
   "brand": "gitlab",
   "description": "GitLab 프로젝트·이슈·MR 조회와 작업",
-  "version": 2,
+  "version": 3,
   "mcp": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-mcp-server",
     "asset": "gitlab-mcp-{os}-{arch}",
-    "tag_prefix": "mcp/",
+    "tag_prefix": "v",
     "binary": "gitlab-mcp"
   },
   "cli": {
-    "repo": "hive-ao/hive-releases",
+    "repo": "hive-ao/go-platform-cli",
     "asset": "gitlab-cli-{os}-{arch}",
-    "tag_prefix": "gitlab-cli/",
+    "tag_prefix": "cli/gitlab/",
     "binary": "gitlab-cli"
   },
   "cli_bin_env": "GITLAB_MCP_CLI_BIN",
