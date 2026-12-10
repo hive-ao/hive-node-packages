@@ -135,6 +135,11 @@
       "version": 2
     },
     {
+      "name": "weather",
+      "title": "날씨",
+      "version": 1
+    },
+    {
       "name": "youtube",
       "title": "YouTube",
       "version": 3

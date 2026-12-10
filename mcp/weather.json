@@ -1,0 +1,24 @@
+{
+  "name": "weather",
+  "title": "날씨",
+  "brand": "",
+  "description": "Open-Meteo로 현재 날씨·예보 조회(읽기 전용) · 키 없이 쓴다 · Open-Meteo(CC BY 4.0, 비상업 무료)",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "weather-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "weather-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "weather-cli-{os}-{arch}",
+    "tag_prefix": "cli/weather/",
+    "binary": "weather-cli"
+  },
+  "cli_bin_env": "WEATHER_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "키 없이 바로 쓴다. 데이터는 Open-Meteo(CC BY 4.0, 비상업 무료)이며 호출 한도를 넘으면(429) 안내가 나온다."
+}
