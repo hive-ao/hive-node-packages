@@ -10,9 +10,19 @@
   ],
   "mcp": [
     {
+      "name": "apple",
+      "title": "Apple",
+      "version": 1
+    },
+    {
       "name": "aws",
       "title": "AWS",
       "version": 3
+    },
+    {
+      "name": "brave",
+      "title": "Brave Search",
+      "version": 1
     },
     {
       "name": "client",
@@ -60,6 +70,11 @@
       "version": 3
     },
     {
+      "name": "google",
+      "title": "Google Workspace",
+      "version": 1
+    },
+    {
       "name": "grafana",
       "title": "Grafana",
       "version": 3
@@ -70,9 +85,19 @@
       "version": 3
     },
     {
+      "name": "m365",
+      "title": "Microsoft 365",
+      "version": 1
+    },
+    {
       "name": "mariadb",
       "title": "MariaDB",
       "version": 4
+    },
+    {
+      "name": "notion",
+      "title": "Notion",
+      "version": 1
     },
     {
       "name": "quality",
@@ -98,6 +123,11 @@
       "name": "sshman",
       "title": "SSH Manager",
       "version": 3
+    },
+    {
+      "name": "telegram",
+      "title": "Telegram",
+      "version": 1
     },
     {
       "name": "terraform",

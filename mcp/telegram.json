@@ -1,0 +1,24 @@
+{
+  "name": "telegram",
+  "title": "Telegram",
+  "brand": "telegram",
+  "description": "텔레그램 봇 API·계정 API로 메시지 조회와 전송",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "telegram-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "telegram-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "telegram-cli-{os}-{arch}",
+    "tag_prefix": "cli/telegram/",
+    "binary": "telegram-cli"
+  },
+  "cli_bin_env": "TELEGRAM_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "봇 토큰, 그리고 계정 API용 api id·api hash·로그인 세션 문자열을 하이브 키 저장소에 등록해 쓴다. 계정 첫 로그인은 터미널에서 telegram-cli auth login을 한 번 한다. 계정 API를 자동화에 쓰면 텔레그램이 계정을 제한할 수 있다."
+}

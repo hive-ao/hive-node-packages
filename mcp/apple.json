@@ -1,0 +1,24 @@
+{
+  "name": "apple",
+  "title": "Apple",
+  "brand": "apple",
+  "description": "macOS 메일·메모·캘린더 조회와 작업(맥 전용)",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "apple-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "apple-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "apple-cli-{os}-{arch}",
+    "tag_prefix": "cli/apple/",
+    "binary": "apple-cli"
+  },
+  "cli_bin_env": "APPLE_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "계정 키는 없다. macOS 전용이며 처음 쓸 때 뜨는 자동화·캘린더 접근 허용 창을 허용해야 한다. 거절하면 시스템 설정의 개인정보 보호 및 보안에서 다시 허용한다."
+}

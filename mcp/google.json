@@ -1,0 +1,24 @@
+{
+  "name": "google",
+  "title": "Google Workspace",
+  "brand": "google",
+  "description": "지메일·챗·캘린더·드라이브·킵 조회와 작업",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "google-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "google-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "google-cli-{os}-{arch}",
+    "tag_prefix": "cli/google/",
+    "binary": "google-cli"
+  },
+  "cli_bin_env": "GOOGLE_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "본인 구글 클라우드 프로젝트에서 만든 OAuth 클라이언트 id·secret과 로그인으로 받은 refresh token을 하이브 키 저장소에 등록해 쓴다. 챗·킵 API는 워크스페이스(회사) 계정에서만 된다."
+}

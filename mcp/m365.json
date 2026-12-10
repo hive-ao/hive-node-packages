@@ -1,0 +1,24 @@
+{
+  "name": "m365",
+  "title": "Microsoft 365",
+  "brand": "microsoft",
+  "description": "Microsoft 365 메일·캘린더·OneDrive·Teams 등 조회와 작업",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "m365-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "m365-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "m365-cli-{os}-{arch}",
+    "tag_prefix": "cli/m365/",
+    "binary": "m365-cli"
+  },
+  "cli_bin_env": "M365_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "본인이 Azure에 등록한 앱의 클라이언트 id(필요하면 secret)·테넌트와 로그인으로 받은 refresh token을 하이브 키 저장소에 등록해 쓴다. 회사 계정은 조직 관리자 동의가 필요할 수 있다."
+}

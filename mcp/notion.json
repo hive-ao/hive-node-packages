@@ -1,0 +1,24 @@
+{
+  "name": "notion",
+  "title": "Notion",
+  "brand": "notion",
+  "description": "Notion 페이지·데이터베이스·블록 조회와 작업",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "notion-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "notion-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "notion-cli-{os}-{arch}",
+    "tag_prefix": "cli/notion/",
+    "binary": "notion-cli"
+  },
+  "cli_bin_env": "NOTION_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "노션에서 만든 내부 통합(integration) 토큰 하나를 하이브 키 저장소에 등록해 쓴다. 통합에 페이지·데이터베이스를 공유(연결)해야 보인다."
+}

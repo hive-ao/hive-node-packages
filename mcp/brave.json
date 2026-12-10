@@ -1,0 +1,24 @@
+{
+  "name": "brave",
+  "title": "Brave Search",
+  "brand": "brave",
+  "description": "Brave Search로 웹·뉴스·이미지 검색(읽기 전용)",
+  "version": 1,
+  "mcp": {
+    "repo": "hive-ao/go-mcp-server",
+    "asset": "brave-mcp-{os}-{arch}",
+    "tag_prefix": "v",
+    "binary": "brave-mcp"
+  },
+  "cli": {
+    "repo": "hive-ao/go-platform-cli",
+    "asset": "brave-cli-{os}-{arch}",
+    "tag_prefix": "cli/brave/",
+    "binary": "brave-cli"
+  },
+  "cli_bin_env": "BRAVE_MCP_CLI_BIN",
+  "configure": {
+    "method": "standard"
+  },
+  "guide": "Brave Search API 키(구독 토큰) 하나를 하이브 키 저장소에 등록해 쓴다. 요금제별 호출 한도를 넘으면(429) 안내가 나온다."
+}
