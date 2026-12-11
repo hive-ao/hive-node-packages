@@ -3,7 +3,7 @@
   "title": "Microsoft 365",
   "brand": "microsoft",
   "description": "Microsoft 365 메일·캘린더·OneDrive·Teams 등 조회와 작업",
-  "version": 1,
+  "version": 2,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "m365-mcp-{os}-{arch}",
@@ -13,7 +13,7 @@
   "cli": {
     "repo": "hive-ao/go-platform-cli",
     "asset": "m365-cli-{os}-{arch}",
-    "tag_prefix": "cli/m365/",
+    "tag_prefix": "cli/msgraph/",
     "binary": "m365-cli"
   },
   "cli_bin_env": "M365_MCP_CLI_BIN",
