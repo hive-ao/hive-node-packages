@@ -3,7 +3,7 @@
   "title": "Google Workspace",
   "brand": "google",
   "description": "지메일·챗·캘린더·드라이브·킵 조회와 작업",
-  "version": 1,
+  "version": 2,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "google-mcp-{os}-{arch}",
@@ -20,5 +20,5 @@
   "configure": {
     "method": "standard"
   },
-  "guide": "본인 구글 클라우드 프로젝트에서 만든 OAuth 클라이언트 id·secret과 로그인으로 받은 refresh token을 하이브 키 저장소에 등록해 쓴다. 챗·킵 API는 워크스페이스(회사) 계정에서만 된다."
+  "guide": "지금은 본인 구글 클라우드 프로젝트의 OAuth 클라이언트로 로그인해 연결한다(클라이언트 없이 로그인만 하는 공용 앱은 아직 준비 전이다). ① 쓸 API(Gmail·Chat·Calendar·Drive·Keep)를 켜고 OAuth 동의 화면을 구성한 뒤 「데스크톱 앱」 클라이언트를 만든다. ② client_id·client_secret을 google-cli 설정(~/.google-cli/config.yaml)에 넣고 `google-cli auth login --print-refresh-token`으로 로그인한다. ③ client_id·client_secret·refresh token을 하이브 키 저장소에 등록한다. 동의 화면이 외부·테스트 상태면 계정을 테스트 사용자에 넣어야 하고 로그인은 7일 뒤 만료된다. 챗·킵 API는 워크스페이스(회사) 계정에서만 된다."
 }

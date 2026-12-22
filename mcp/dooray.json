@@ -3,7 +3,7 @@
   "title": "Dooray",
   "brand": "",
   "description": "Dooray 프로젝트·업무·위키·메신저",
-  "version": 4,
+  "version": 5,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "dooray-mcp-{os}-{arch}",
@@ -20,5 +20,5 @@
   "configure": {
     "method": "standard"
   },
-  "guide": "Dooray API 토큰(테넌트ID:토큰)과 API 호스트(보통 https://api.dooray.com)를 넣는다. 계정은 연결 목록에서 여러 개 더할 수 있고, MCP 호출에서 프로필을 비우면 기본 계정을 쓴다. 회원 전체 조회까지 쓰려면 회사당 하나인 Admin 토큰을 넣는다."
+  "guide": "두레이는 로그인 없이 API 토큰으로 연결한다. Dooray API 토큰(테넌트ID:토큰)과 API 호스트(보통 https://api.dooray.com)를 넣는다. 계정은 연결 목록에서 여러 개 더할 수 있고, MCP 호출에서 프로필을 비우면 기본 계정을 쓴다. 회원 전체 조회까지 쓰려면 회사당 하나인 Admin 토큰을 넣는다."
 }
