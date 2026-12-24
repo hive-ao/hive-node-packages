@@ -3,7 +3,7 @@
   "title": "Google Workspace",
   "brand": "google",
   "description": "지메일·챗·캘린더·드라이브·킵 조회와 작업",
-  "version": 2,
+  "version": 3,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "google-mcp-{os}-{arch}",
@@ -20,5 +20,5 @@
   "configure": {
     "method": "standard"
   },
-  "guide": "지금은 본인 구글 클라우드 프로젝트의 OAuth 클라이언트로 로그인해 연결한다(클라이언트 없이 로그인만 하는 공용 앱은 아직 준비 전이다). ① 쓸 API(Gmail·Chat·Calendar·Drive·Keep)를 켜고 OAuth 동의 화면을 구성한 뒤 「데스크톱 앱」 클라이언트를 만든다. ② client_id·client_secret을 google-cli 설정(~/.google-cli/config.yaml)에 넣고 `google-cli auth login --print-refresh-token`으로 로그인한다. ③ client_id·client_secret·refresh token을 하이브 키 저장소에 등록한다. 동의 화면이 외부·테스트 상태면 계정을 테스트 사용자에 넣어야 하고 로그인은 7일 뒤 만료된다. 챗·킵 API는 워크스페이스(회사) 계정에서만 된다."
+  "guide": "연결 방식에서 「구글 로그인」을 고르고 「로그인」을 누르면 브라우저에서 끝난다. 먼저 쓸 서비스의 범위 칸(지메일·챗·캘린더·드라이브·문서·스프레드시트·프레젠테이션·할일·연락처·설문지·미트·서치콘솔)을 고른다. 안 고르면 캘린더만 받는다. 지금은 테스트 상태라 등록한 계정만 로그인되고 7일마다 다시 로그인한다. 계정이 여럿이면 연결을 이름으로 나눠 계정·방식을 따로 고른다. 챗·킵은 워크스페이스(회사) 계정에서만 된다. 챗은 구글 콘솔의 Chat 앱 설정이 더 필요해 로그인만으로는 아직 안 된다. 킵은 자기 클라이언트(「내 클라이언트로 로그인」·「직접 만든 키」)에서만 된다. 방식 칸이 안 보이면 MCP와 CLI를 새 판으로 갱신한다."
 }

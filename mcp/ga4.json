@@ -3,7 +3,7 @@
   "title": "Google Analytics(GA4)",
   "brand": "googleanalytics",
   "description": "GA4 속성·보고서 조회",
-  "version": 3,
+  "version": 4,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "ga4-mcp-{os}-{arch}",
@@ -20,5 +20,5 @@
   "configure": {
     "method": "standard"
   },
-  "guide": "GCP에서 Analytics Data·Admin API를 켜고 서비스 계정 키(JSON)를 발급한 뒤, GA4 속성에 그 서비스 계정 이메일을 뷰어로 추가한다. 키 JSON과 속성 ID를 넣는다."
+  "guide": "연결 방식에서 「구글 로그인」을 고르고 「로그인」을 누르면 브라우저에서 끝난다. GA4 속성을 볼 수 있는 계정으로 로그인한다. 지금은 테스트 상태라 등록한 계정만 로그인되고 7일마다 다시 로그인한다. 계정이 여럿이면 연결을 이름으로 나눠 계정·방식을 따로 고른다. 「서비스 계정 키」를 쓰려면 키(JSON)의 서비스 계정 이메일을 속성에 뷰어로 추가한다. 방식 칸이 안 보이면 MCP와 CLI를 새 판으로 갱신한다."
 }

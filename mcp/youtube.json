@@ -3,7 +3,7 @@
   "title": "YouTube",
   "brand": "youtube",
   "description": "YouTube 채널·영상·분석 조회와 업로드",
-  "version": 3,
+  "version": 4,
   "mcp": {
     "repo": "hive-ao/go-mcp-server",
     "asset": "youtube-mcp-{os}-{arch}",
@@ -27,5 +27,5 @@
     ],
     "note": "하이브가 도는 PC에서 브라우저가 열린다 — 다른 PC에서 웹을 보고 있으면 그 PC에서 로그인할 수 없다."
   },
-  "guide": "GCP에서 YouTube Data API v3·Analytics API를 켜고 OAuth 동의 화면(테스트 사용자에 채널 계정)과 데스크톱 앱 OAuth 클라이언트 JSON을 만든다. 설정 뒤 이 PC의 브라우저로 채널 소유 계정에 로그인한다."
+  "guide": "연결 방식에서 「구글 로그인」을 고르고 「로그인」을 누르면 브라우저에서 끝난다. 채널을 가진 계정으로 로그인한다. 지금은 테스트 상태라 등록한 계정만 로그인되고 7일마다 다시 로그인한다. 계정이 여럿이면 연결을 이름으로 나눠 계정·방식을 따로 고른다. 자기 클라이언트(「내 클라이언트로 로그인」·「OAuth 클라이언트 파일」)도 쓸 수 있다. 방식 칸이 안 보이면 MCP와 CLI를 새 판으로 갱신한다."
 }

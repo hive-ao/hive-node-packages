@@ -52,7 +52,7 @@
     {
       "name": "ga4",
       "title": "Google Analytics(GA4)",
-      "version": 3
+      "version": 4
     },
     {
       "name": "git",
@@ -72,7 +72,7 @@
     {
       "name": "google",
       "title": "Google Workspace",
-      "version": 2
+      "version": 3
     },
     {
       "name": "grafana",
@@ -142,7 +142,7 @@
     {
       "name": "youtube",
       "title": "YouTube",
-      "version": 3
+      "version": 4
     }
   ]
 }
