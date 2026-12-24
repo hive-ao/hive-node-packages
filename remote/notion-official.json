@@ -1,0 +1,10 @@
+{
+  "name": "notion-official",
+  "title": "Notion",
+  "brand": "notion",
+  "description": "Notion 공식 MCP — 페이지·데이터베이스 검색과 작업",
+  "version": 1,
+  "url": "https://mcp.notion.com/mcp",
+  "auth": "oauth",
+  "guide": "Notion 로그인만 하면 끝이다. 키나 주소를 넣지 않는다.\n게스트 계정은 연결할 수 없고, 워크스페이스 관리자가 막아 두었을 수 있다."
+}

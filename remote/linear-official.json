@@ -1,0 +1,10 @@
+{
+  "name": "linear-official",
+  "title": "Linear",
+  "brand": "linear",
+  "description": "Linear 공식 MCP — 이슈·프로젝트·댓글 조회와 작업",
+  "version": 1,
+  "url": "https://mcp.linear.app/mcp",
+  "auth": "oauth",
+  "guide": "Linear 로그인만 하면 끝이다. 키나 주소를 넣지 않는다.\nLinear 워크스페이스에 속한 계정이 없으면 연결할 수 없다."
+}

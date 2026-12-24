@@ -97,7 +97,7 @@
     {
       "name": "notion",
       "title": "Notion",
-      "version": 1
+      "version": 2
     },
     {
       "name": "quality",
@@ -143,6 +143,28 @@
       "name": "youtube",
       "title": "YouTube",
       "version": 4
+    }
+  ],
+  "remotes": [
+    {
+      "name": "atlassian-official",
+      "title": "Atlassian",
+      "version": 1
+    },
+    {
+      "name": "cloudflare-official",
+      "title": "Cloudflare",
+      "version": 1
+    },
+    {
+      "name": "linear-official",
+      "title": "Linear",
+      "version": 1
+    },
+    {
+      "name": "notion-official",
+      "title": "Notion",
+      "version": 1
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "atlassian-official",
+  "title": "Atlassian",
+  "brand": "atlassian",
+  "description": "Atlassian 공식 MCP — Jira·Confluence 조회와 작업",
+  "version": 1,
+  "url": "https://mcp.atlassian.com/v2/mcp",
+  "auth": "oauth",
+  "guide": "Atlassian 로그인만 하면 끝이다. 키나 주소를 넣지 않는다.\n조직 관리자가 접속을 허용할 도메인을 제한해 두었으면 연결할 수 없다."
+}

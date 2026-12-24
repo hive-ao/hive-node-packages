@@ -1,0 +1,10 @@
+{
+  "name": "cloudflare-official",
+  "title": "Cloudflare",
+  "brand": "cloudflare",
+  "description": "Cloudflare 공식 MCP — Cloudflare API 호출과 문서 검색",
+  "version": 1,
+  "url": "https://mcp.cloudflare.com/mcp",
+  "auth": "oauth",
+  "guide": "Cloudflare 로그인만 하면 끝이다. 키나 주소를 넣지 않는다. 할 수 있는 일은 로그인 화면에서 허용한 권한까지다.\nCloudflare 계정이 없으면 연결할 수 없다."
+}
